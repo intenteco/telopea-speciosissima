@@ -1,0 +1,23 @@
+@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/telopea-speciosissima> a eco:FloraSpecimen ;
+    dct:title "New South Wales Waratah" ;
+    dwc:scientificName "Telopea speciosissima" ;
+    dwc:vernacularName "New South Wales waratah" ;
+    dwc:kingdom "Plantae" ;
+    dwc:order "Proteales" ;
+    dwc:family "Proteaceae" ;
+    eco:bodyPlan "shrub" ;
+    eco:adultHeightM "2.5"^^xsd:decimal ;
+    eco:adultMassKg "3.5"^^xsd:decimal ;
+    eco:groundContact "y_0" ;
+    eco:subterraneanNetwork true ;
+    eco:nonViolent true ;
+    eco:wavelengthNm "640.0"^^xsd:decimal ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/telopea-speciosissima#socket_root_or_mycelium> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/telopea-speciosissima#socket_pollinator_or_substrate> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/telopea-speciosissima#socket_inflorescence_or_cap> ;
+    eco:hasSocket <https://ecopunk.org/entity/taxa/telopea-speciosissima#socket_inspect> .

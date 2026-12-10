@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.323199987411499,
+      2.585020065307617,
+      0.3289099931716919
+    ],
+    "bounds_min": [
+      -0.40564000606536865,
+      0.00139999995008111,
+      -0.420740008354187
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 3.932931661605835,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.041220009326934814,
+      1.2932100296020508,
+      -0.04591500759124756
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 29,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 3.932931661605835,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 13172,
+    "vertex_count": 6710,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 220864,
+    "path": "\\\\?\\C:\\github\\eco-intent\\telopea-speciosissima\\dist\\telopea-speciosissima.10d",
+    "sha256": "2b99c88cf9b217f8576a9e546cdc40d0e2b644586649cb9a9ae62dc1eee811a9"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 133903,
+      "camera_distance_applied": 3.932931661605835,
+      "camera_distance_requested": 3.932931661605835,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.041220009326934814,
+        1.2932100296020508,
+        -0.04591500759124756
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "b5f5a165a30f196f121b1c25385354ee57822efa8fe357c3f236ac992c2054ee",
+      "width": 2048
+    },
+    {
+      "bytes": 141318,
+      "camera_distance_applied": 3.932931661605835,
+      "camera_distance_requested": 3.932931661605835,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.041220009326934814,
+        1.2932100296020508,
+        -0.04591500759124756
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "5508cf5600389eab0343cefd038235dc0dc6d2e5f9b990a64a412c9b24e3c823",
+      "width": 2048
+    },
+    {
+      "bytes": 148421,
+      "camera_distance_applied": 3.932931661605835,
+      "camera_distance_requested": 3.932931661605835,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.041220009326934814,
+        1.2932100296020508,
+        -0.04591500759124756
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "e10c6e498f80c5746ee011cfad86d68e62f7e3caf069c0c32c5a52c444cddb86",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-27",
+  "slug": "telopea-speciosissima",
+  "inspected_by_generator": false
+}
