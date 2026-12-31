@@ -1,38 +1,77 @@
-schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/telopea-speciosissima"
-"@type": "HypermediaAssetManifest"
-name: "telopea-speciosissima"
-slug: "telopea-speciosissima"
-title: "New South Wales Waratah"
-domain: "biosphere"
+---
+schema: yaml-ld-q42/v2
+'@id': https://ns.civics.au/entity/taxa/telopea-speciosissima
+'@type': HypermediaAssetManifest
+name: telopea-speciosissima
+slug: telopea-speciosissima
+title: New South Wales Waratah
+domain: biosphere
 fiction: false
 export_ai_tools: true
-dcterms:title: "New South Wales Waratah"
-dcterms:creator: "Timothy Charles Holborn"
-dcterms:license: "CC-BY-NC-ND-4.0"
+dcterms:title: New South Wales Waratah
+dcterms:creator: Timothy Charles Holborn
+dcterms:license: CC-BY-NC-ND-4.0
 human_rights_governance:
-  agreement_basis: "Permissive Commons and UDHR Article 27(2) / ICESCR Article 15(1)(c)"
+  agreement_basis: Permissive Commons (PC-PAYDOWN-1.0) and UDHR Article 27(2) / ICESCR
+    Article 15(1)(c)
   moral_rights_protected: true
+  human_agency_custody: natural_person_author_stewardship
 computational_strata:
-  L0: "continuum_contact_ground_or_plinth_m64"
-  L1: "skl2_articulated_joint_tree"
-  L2: "soft_tissue_or_mechanism_mrp1"
-  L3: "material_chemistry_bsdf"
-  L4: "cellular_or_service_hygiene_layer"
-  L5: "ecological_or_civic_socket_graph"
-  L6_QuantumPhysics: "principled_bsdf_photonic_pbr_and_emf_coupling"
+  L0: continuum_contact_ground_or_plinth_m64
+  L1: skl2_articulated_joint_tree
+  L2: soft_tissue_or_mechanism_mrp1
+  L3: material_chemistry_bsdf
+  L4: cellular_or_service_hygiene_layer
+  L5: ecological_or_civic_socket_graph
+  L6_QuantumPhysics: principled_bsdf_photonic_pbr_and_emf_coupling
 artifacts:
-  hmc: "dist/telopea-speciosissima.hmc"
-  primary_10d: "dist/telopea-speciosissima-pbr.10d"
-  gtop_q42: "dist/telopea-speciosissima-gtop.q42"
-  lore_q42: "dist/taxon.q42"
+  hmc: dist/telopea-speciosissima.hmc
+  primary_10d: dist/telopea-speciosissima-pbr.10d
+  impostor: dist/telopea-speciosissima.impo
+  actuation_vibe: source/actuation.vibe
+  actuation_vbc: dist/actuation.vbc
+  custodianship_n3: source/custodianship.n3
+  derivatives:
+    film: dist/derivatives/telopea-speciosissima-film-h5.10d
+    game: dist/derivatives/telopea-speciosissima-game-h4-slim.10d
+    cartoon: dist/derivatives/telopea-speciosissima-cartoon.10d
 odrl_policy:
-  policy_id: "PC-PAYDOWN-1.0"
+  policy_id: PC-PAYDOWN-1.0
   attribution_required: true
   free_for_natural_persons: true
   perpetual_fees_prohibited: true
-  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
-maturity_tier: "M0"
+  author_attribution: Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)
+maturity_tier: M0
 provenance:
-  was_derived_from: "urn:sha256:0b77ad19cab4c58910db9629153b15f3a246d3f4ac3b0785e8223c593a84c69d"
-  pre_upgrade_sha256: "0b77ad19cab4c58910db9629153b15f3a246d3f4ac3b0785e8223c593a84c69d"
+  was_derived_from: urn:sha256:0b77ad19cab4c58910db9629153b15f3a246d3f4ac3b0785e8223c593a84c69d
+  pre_upgrade_sha256: 0b77ad19cab4c58910db9629153b15f3a246d3f4ac3b0785e8223c593a84c69d
+spatial_boundaries:
+  aabb_min_m:
+  - -0.4056
+  - 0.0
+  - -0.4207
+  aabb_max_m:
+  - 0.3232
+  - 2.5836
+  - 0.3289
+  coordinate_frame: right_handed_y_up_meters
+'@context':
+  '@vocab': https://ns.civics.au/schema/q42#
+  q42: https://ns.civics.au/schema/q42#
+  eco: https://ns.civics.au/ontology/biosphere#
+  dcterms: http://purl.org/dc/terms/
+schema_version: yaml-ld-q42/v2
+license_policy: PC-PAYDOWN-1.0
+epistemic_class: EMPIRICAL
+embodiment_mode: holographic_10d_v2
+domain_guild: flora
+multi_scale_layers:
+- L0Continuum
+- L1RigidArticulatedPgaXpbd
+- L2SoftBodyFluid
+- L3MolecularChemical
+- L4CellularBiological
+- L5EcologicalGeomorphic
+- L6QuantumPhysics
+human_review_status: PENDING_HUMAN_REVIEW
+art_approval: PENDING_HUMAN_REVIEW

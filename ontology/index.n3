@@ -1,6 +1,13 @@
-@prefix eco: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/telopea-speciosissima> a eco:FloraSpecimen ;
-    dct:title "New South Wales Waratah" ;
-    eco:primaryTaxon <https://ecopunk.org/entity/taxa/telopea-speciosissima#taxon> .
+taxon:telopea-speciosissima-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Telopea speciosissima (Sm.) R.Br. Package Index"@en ;
+    dct:subject taxon:telopea-speciosissima ;
+    q42:bundlePath "dist/telopea-speciosissima.hmc" ;
+    q42:primaryContainer "dist/telopea-speciosissima-pbr.10d" ;
+    q42:impostorAtlas "dist/telopea-speciosissima.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .

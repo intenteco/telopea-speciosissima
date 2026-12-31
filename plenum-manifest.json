@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/telopea-speciosissima",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/telopea-speciosissima",
   "slug": "telopea-speciosissima",
   "title": "New South Wales Waratah",
   "source_repo": "eco-intent",

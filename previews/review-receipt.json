@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 220864,
-    "path": "\\\\?\\C:\\github\\eco-intent\\telopea-speciosissima\\dist\\telopea-speciosissima.10d",
+    "path": "\\/?/<workspace>/eco-intent\\telopea-speciosissima/dist\\telopea-speciosissima.10d",
     "sha256": "2b99c88cf9b217f8576a9e546cdc40d0e2b644586649cb9a9ae62dc1eee811a9"
   },
   "textures": {
