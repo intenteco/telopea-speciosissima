@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 220864,
-    "path": "\\/?/<workspace>/eco-intent\\telopea-speciosissima/dist\\telopea-speciosissima.10d",
-    "sha256": "2b99c88cf9b217f8576a9e546cdc40d0e2b644586649cb9a9ae62dc1eee811a9"
+    "bytes": 245504,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\telopea-speciosissima\\cubic\\export\\telopea-speciosissima-pbr.10d",
+    "sha256": "85243b1d3ca5fed82449f9c0c7d4729aad8e32f317ceecb98830aaff41fda96a"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 133903,
+      "bytes": 4766127,
       "camera_distance_applied": 3.932931661605835,
       "camera_distance_requested": 3.932931661605835,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "b5f5a165a30f196f121b1c25385354ee57822efa8fe357c3f236ac992c2054ee",
+      "sha256": "92f1b81f4317f6549477c0ccac015d73f8a2053a08990505e1585ec52e53f431",
       "width": 2048
     },
     {
-      "bytes": 141318,
+      "bytes": 4772977,
       "camera_distance_applied": 3.932931661605835,
       "camera_distance_requested": 3.932931661605835,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "5508cf5600389eab0343cefd038235dc0dc6d2e5f9b990a64a412c9b24e3c823",
+      "sha256": "5bdc9321a48d03f10c0eec31d935e7a8232546449ef34bf29e9fa061ad8188f3",
       "width": 2048
     },
     {
-      "bytes": 148421,
+      "bytes": 4763332,
       "camera_distance_applied": 3.932931661605835,
       "camera_distance_requested": 3.932931661605835,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "e10c6e498f80c5746ee011cfad86d68e62f7e3caf069c0c32c5a52c444cddb86",
+      "sha256": "d0d7738e66c0aa6344ebf5b4ca127d4b6b2ab47d7af42e60ae1664c90da9ecf1",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-27",
-  "slug": "telopea-speciosissima",
-  "inspected_by_generator": false
+  ]
 }
