@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 252416,
-    "path": "\\\\?\\C:\\github\\eco-intent\\telopea-speciosissima\\dist\\telopea-speciosissima-pbr.10d",
+    "path": "telopea-speciosissima/dist/telopea-speciosissima-pbr.10d",
     "sha256": "0c851f8c2a7f13968f04ad0c54413f621c1027cd0c26698bf2dda65eed144fb0"
   },
   "textures": {
     "asset_key": "outputs/telopea-speciosissima-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\telopea-speciosissima\\dist\\telopea-speciosissima.hmc",
+    "hmc_path": "telopea-speciosissima/dist/telopea-speciosissima.hmc",
     "hmc_sha256": "2f4fd5338b9f46d9dd7c5fe9d047d3ce5c87eb11c3a56241902af3652e832d7a",
     "requested": 0,
     "resident": 0
