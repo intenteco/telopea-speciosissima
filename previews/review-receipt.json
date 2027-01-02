@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 3.932931661605835,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 245504,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\telopea-speciosissima\\cubic\\export\\telopea-speciosissima-pbr.10d",
-    "sha256": "85243b1d3ca5fed82449f9c0c7d4729aad8e32f317ceecb98830aaff41fda96a"
+    "bytes": 252416,
+    "path": "\\\\?\\C:\\github\\eco-intent\\telopea-speciosissima\\dist\\telopea-speciosissima-pbr.10d",
+    "sha256": "0c851f8c2a7f13968f04ad0c54413f621c1027cd0c26698bf2dda65eed144fb0"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/telopea-speciosissima-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\telopea-speciosissima\\dist\\telopea-speciosissima.hmc",
+    "hmc_sha256": "2f4fd5338b9f46d9dd7c5fe9d047d3ce5c87eb11c3a56241902af3652e832d7a",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4766127,
+      "bytes": 682513,
       "camera_distance_applied": 3.932931661605835,
       "camera_distance_requested": 3.932931661605835,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "92f1b81f4317f6549477c0ccac015d73f8a2053a08990505e1585ec52e53f431",
-      "width": 2048
+      "height": 768,
+      "sha256": "ef2e8b0b518a132e6ba3947d950e8b5cf2980edab50b208fafd069963e0edd64",
+      "width": 768
     },
     {
-      "bytes": 4772977,
+      "bytes": 685072,
       "camera_distance_applied": 3.932931661605835,
       "camera_distance_requested": 3.932931661605835,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "5bdc9321a48d03f10c0eec31d935e7a8232546449ef34bf29e9fa061ad8188f3",
-      "width": 2048
+      "height": 768,
+      "sha256": "9128690fe9276ee9671e6368133cbdb736f5bb2c262dccd2b3606f6c5a15ff46",
+      "width": 768
     },
     {
-      "bytes": 4763332,
+      "bytes": 682746,
       "camera_distance_applied": 3.932931661605835,
       "camera_distance_requested": 3.932931661605835,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "d0d7738e66c0aa6344ebf5b4ca127d4b6b2ab47d7af42e60ae1664c90da9ecf1",
-      "width": 2048
+      "height": 768,
+      "sha256": "aacd4c416e344fe5297e773d910eda9edd7b6c438cfd1c41536f4f7b7dd511b8",
+      "width": 768
     }
   ]
 }
